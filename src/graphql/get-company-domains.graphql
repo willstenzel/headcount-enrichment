@@ -1,0 +1,7 @@
+query GetCompanyDomain($recordId: String!) {
+  company(id: $recordId) {
+    id
+    domains
+    name
+  }
+}
